@@ -1,0 +1,17 @@
+[
+    {
+        "category": "Transport",
+        "description": "Bus fare",
+        "amount": 1500.0
+    },
+    {
+        "category": "Food",
+        "description": "Lunch",
+        "amount": 500.0
+    },
+    {
+        "category": "jjguu",
+        "description": "Lunch",
+        "amount": 500.0
+    }
+]
