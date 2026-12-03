@@ -138,16 +138,17 @@ def filter_expense(expenses):
 
     total = Decimal("0")
 
-    formatted_amount = f"₦{expense['amount']:,.2f}"
-
     for index, expense in enumerate(expenses, start=1):
         if expense["category"] == selected_category:
+            formatted_amount = f"₦{expense['amount']:,.2f}"
+
             print(
                 f"{index:<6}"
                 f"{expense['category']:<20}"
                 f"{expense['description']:<20}"
                 f"{formatted_amount:>15}"
             )
+
             total += expense["amount"]
 
     print("-" * 61)
