@@ -102,6 +102,8 @@ The application also uses temporary-file replacement when saving data. This help
 
 The expense file is located relative to the application, so the program can load and save expenses even when launched from a different working directory.
 
+**Note:** `expenses.json` is generated locally when expenses are saved. It is excluded from Git tracking to keep personal expense records out of the public repository.
+
 ## Input Validation and Error Handling
 
 The application validates user input before processing expenses.
@@ -124,11 +126,12 @@ expense_tracker/
 │
 ├── expense.py
 ├── utils.py
-├── expenses.json
 ├── .gitignore
 ├── LICENSE
 └── README.md
 ```
+
+The `expenses.json` file is created locally when the application saves expense records and is not tracked by Git.
 
 ### `expense.py`
 
@@ -148,11 +151,11 @@ Contains the functions responsible for the main expense operations:
 
 ### `expenses.json`
 
-Stores expense records so they can be retrieved when the application is reopened.
+Stores expense records locally so they can be retrieved when the application is reopened.
 
 ### `.gitignore`
 
-Specifies files and directories that Git should ignore, including Python cache files and environment files.
+Specifies files and directories that Git should ignore, including Python cache files, virtual environments, and local expense data.
 
 ### `LICENSE`
 
